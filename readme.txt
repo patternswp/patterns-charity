@@ -4,7 +4,7 @@ Contributors: patternswp, codersantosh
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.0.1
+Stable tag: 2.0.1.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -71,6 +71,9 @@ License: Apache License, Version 2.0, https://www.apache.org/licenses/LICENSE-2.
 Source: https://github.com/google/material-design-icons
 
 == Changelog ==
+
+= 2.0.1.1 =
+* Fixed: Removed a stray `post-template` closing comment from the query no-results pattern, which caused `core/query` block validation errors in the Site Editor.
 
 = 2.0.1 =
 * Tested up to WordPress 7.2.
